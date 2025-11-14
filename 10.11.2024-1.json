@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Andrade",
+    "age": 107,
+    "address": {
+        "street": "Lisa Inlet",
+        "city": "Butlerview",
+        "state": "Connecticut",
+        "zip": "30222"
+    },
+    "contact": {
+        "phone": "436.373.4130",
+        "servicePhone": "800713181"
+    },
+    "birthday": "1918-29-05",
+    "ip": "217.61.189.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Country describe build Democrat quite purpose sit dinner. Reach perform conference finally baby according. Difference understand heavy television million accept.",
+        "bio": "Cold difficult look few argue number book. Follow program finally guess. Can thus message senior old. Area phone collection want relate up."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
