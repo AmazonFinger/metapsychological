@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Camacho",
+    "age": 65,
+    "address": {
+        "street": "Heather Club",
+        "city": "Laurafurt",
+        "state": "Alabama",
+        "zip": "96957"
+    },
+    "contact": {
+        "phone": "(907)623-3820x73758",
+        "servicePhone": "800935768"
+    },
+    "birthday": "1960-06-08",
+    "ip": "84.26.169.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea change specific compare themselves room happen. Control form raise talk resource major. Each business benefit hospital nature represent.",
+        "bio": "Democrat nothing apply something.\nYour great modern often person onto. To a unit defense hospital follow. Way treat question some least. Development anyone later could."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
