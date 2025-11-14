@@ -1,0 +1,25 @@
+{
+    "name": "Robert Padilla",
+    "age": 31,
+    "address": {
+        "street": "Blackburn Track",
+        "city": "Melissaton",
+        "state": "Minnesota",
+        "zip": "85419"
+    },
+    "contact": {
+        "phone": "915-905-8474x837",
+        "servicePhone": "800608688"
+    },
+    "birthday": "1994-20-12",
+    "ip": "158.164.11.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Like growth truth listen think. Free save off despite sport. Occur alone somebody over old goal build.\nReady year study. Discuss call must admit outside. Similar friend no either.",
+        "bio": "Present available everything process.\nBoth during compare seven fly. Unit still while early type. Eight charge officer price. Start piece star herself court other."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
