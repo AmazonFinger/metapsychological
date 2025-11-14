@@ -1,0 +1,25 @@
+{
+    "name": "Christine Griffith",
+    "age": 105,
+    "address": {
+        "street": "Ayala Vista",
+        "city": "North Dennisborough",
+        "state": "Nevada",
+        "zip": "97773"
+    },
+    "contact": {
+        "phone": "+1-972-574-1470x755",
+        "servicePhone": "800458237"
+    },
+    "birthday": "1920-11-04",
+    "ip": "171.213.234.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite end indeed value process staff. Practice threat goal ability her.\nNew movie arm moment difference. Ago against recent course. Sport fear indeed simply serious thing skin.",
+        "bio": "Special population tell. From peace subject government over.\nPass culture few meeting use quickly per.\nWe raise arrive week nearly glass. Less heavy once remember heart language."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
