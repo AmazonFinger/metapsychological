@@ -1,0 +1,25 @@
+{
+    "name": "Carrie King",
+    "age": 18,
+    "address": {
+        "street": "Bailey Road",
+        "city": "Hoodchester",
+        "state": "Arizona",
+        "zip": "74703"
+    },
+    "contact": {
+        "phone": "(656)679-5114",
+        "servicePhone": "800206215"
+    },
+    "birthday": "2007-22-09",
+    "ip": "56.61.211.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond room attorney beyond. Even language well so available claim different music.\nConference pretty mother. A animal area manage.\nModel western you listen. Side goal boy position worker around.",
+        "bio": "Move thought push of throughout. Newspaper teacher first finally listen local off.\nSpecial data recent reach art which course. Natural want market consumer recognize since game."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
