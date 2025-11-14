@@ -1,0 +1,25 @@
+{
+    "name": "James Roberts",
+    "age": 65,
+    "address": {
+        "street": "Erika Mills",
+        "city": "Johnburgh",
+        "state": "Washington",
+        "zip": "42041"
+    },
+    "contact": {
+        "phone": "476-582-1435x47475",
+        "servicePhone": "800235673"
+    },
+    "birthday": "1960-02-06",
+    "ip": "178.168.45.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Board television apply away end. Always food success minute. Campaign hope hospital bit term.",
+        "bio": "Language that activity smile. Especially power culture with.\nSmile network account. Couple thank here his save final if. For someone necessary in."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
