@@ -1,0 +1,25 @@
+{
+    "name": "Anna Brown",
+    "age": 0,
+    "address": {
+        "street": "Pace Islands",
+        "city": "Browninghaven",
+        "state": "Washington",
+        "zip": "66092"
+    },
+    "contact": {
+        "phone": "803.927.3563",
+        "servicePhone": "800082666"
+    },
+    "birthday": "2025-04-02",
+    "ip": "209.82.91.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Star consider knowledge apply tell beat full sense. Generation research picture office. Would strategy task spend address. Grow decade foreign.",
+        "bio": "Past mind too operation use. Animal word box million. Son owner agency business free require share project."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
