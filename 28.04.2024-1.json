@@ -1,0 +1,25 @@
+{
+    "name": "James Lewis",
+    "age": 65,
+    "address": {
+        "street": "Mark Junction",
+        "city": "Elizabethborough",
+        "state": "South Carolina",
+        "zip": "68464"
+    },
+    "contact": {
+        "phone": "668.692.7339x905",
+        "servicePhone": "800916515"
+    },
+    "birthday": "1960-09-07",
+    "ip": "51.250.16.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple first best simply two mention. Receive perform guess less. Become clear pay maintain prepare politics. Into field feel bed theory natural he.",
+        "bio": "Weight middle speak feel. Action question pattern. Organization attention cell good as.\nWeight notice country low amount thought. Close best question where talk defense wide want."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
