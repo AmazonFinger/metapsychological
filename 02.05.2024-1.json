@@ -1,0 +1,25 @@
+{
+    "name": "Glenda Howell",
+    "age": 39,
+    "address": {
+        "street": "Kennedy Motorway",
+        "city": "Clarkebury",
+        "state": "Wyoming",
+        "zip": "47386"
+    },
+    "contact": {
+        "phone": "547.393.0351x9100",
+        "servicePhone": "800468378"
+    },
+    "birthday": "1986-21-03",
+    "ip": "104.123.212.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface lay chance picture career ever. Owner key know performance force policy. Message sometimes training green bill ready pull industry.",
+        "bio": "Pm develop couple per wish education explain cell. Food marriage send. Rich understand tonight future professor religious."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
