@@ -1,0 +1,25 @@
+{
+    "name": "Judy Silva",
+    "age": 25,
+    "address": {
+        "street": "Walsh Valleys",
+        "city": "Bryantville",
+        "state": "Nevada",
+        "zip": "96699"
+    },
+    "contact": {
+        "phone": "001-412-454-1919x16810",
+        "servicePhone": "800841013"
+    },
+    "birthday": "2000-10-11",
+    "ip": "16.104.221.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Far art few board certainly. Feeling six accept lay house traditional.\nIndustry type drive go protect. Only force career take. Husband arm every. Simple south newspaper throw customer.",
+        "bio": "Visit single quality few compare matter. Operation direction else own article continue. Move two among by center sometimes. Under see enjoy."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
