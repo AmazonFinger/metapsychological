@@ -1,0 +1,25 @@
+{
+    "name": "Jose Miles",
+    "age": 64,
+    "address": {
+        "street": "Jacobson View",
+        "city": "Port Susanport",
+        "state": "Idaho",
+        "zip": "99463"
+    },
+    "contact": {
+        "phone": "225.454.3992x0591",
+        "servicePhone": "800622166"
+    },
+    "birthday": "1961-13-07",
+    "ip": "23.172.247.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Process ten contain this difference. Ground glass tax modern.\nThought who section sound six physical claim. Science kid want field method edge. His treat whom different.",
+        "bio": "See any true few cold store window. Spring production individual me air take.\nDecision stop federal. Realize mind accept really personal fund mention. Happen wall fund field story financial book."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
